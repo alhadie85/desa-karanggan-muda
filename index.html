@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yayasan Alhadi Karanggan — Portal Pendidikan Resmi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #FAF9F6; color: #18181B; }
+    h1, h2, h3, .font-serif { font-family: 'Fraunces', Georgia, serif; }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-[#FAF9F6]/95 backdrop-blur border-b border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-6">
+      <a href="#beranda" class="flex items-center gap-3 shrink-0">
+        <img src="/assets/aistudio/LOGO_6f30b0fb.jpg" alt="Logo Yayasan Alhadi Karanggan" class="w-9 h-9 rounded-md object-contain bg-white border border-stone-200 p-0.5" />
+        <span class="font-serif text-lg font-semibold text-stone-900 whitespace-nowrap">Yayasan Alhadi Karanggan</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-stone-600">
+        <a href="#profil" class="hover:text-[#0B5D46]">Profil</a>
+        <a href="#berita" class="hover:text-[#0B5D46]">Berita</a>
+        <a href="#dokumen" class="hover:text-[#0B5D46]">Dokumen</a>
+        <a href="#galeri" class="hover:text-[#0B5D46]">Galeri</a>
+        <a href="#lokasi" class="hover:text-[#0B5D46]">Lokasi</a>
+      </nav>
+      <button onclick="toggleAdminModal(true)" class="px-4 py-2 text-xs sm:text-sm font-medium bg-[#0B5D46] text-white rounded-lg hover:bg-[#094A38] whitespace-nowrap">
+        Portal Admin
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="beranda" class="pt-12 pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+        <div class="lg:col-span-6 flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-mono uppercase tracking-widest text-[#0B5D46]">Karanggan · Gunung Putri · Kabupaten Bogor</p>
+            <h1 class="mt-4 text-4xl sm:text-5xl font-serif font-semibold text-stone-900 leading-tight">
+              Membina Generasi Berakhlak, Cerdas, dan Mandiri
+            </h1>
+            <p class="mt-5 text-base sm:text-lg text-stone-600 leading-relaxed">
+              Portal resmi <strong>YAYASAN ALHADI KARANGGAN</strong>. Menyajikan informasi pendidikan, warta sekolah, arsip dokumen resmi, dan layanan konsultasi langsung.
+            </p>
+          </div>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="https://wa.me/62816268477" target="_blank" rel="noopener noreferrer" class="px-5 py-3 text-sm font-medium bg-[#0B5D46] text-white rounded-lg hover:bg-[#094A38]">
+              WhatsApp 0816268477
+            </a>
+            <a href="#dokumen" class="px-5 py-3 text-sm font-medium bg-white border border-stone-200 text-stone-800 rounded-lg hover:bg-stone-100">
+              Pusat Dokumen
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <img src="/assets/aistudio/photo_2024-05-19_20-35-16_073e7cc4.jpg" alt="Kegiatan Asesmen Yayasan Alhadi Karanggan" class="w-full h-full min-h-[300px] object-cover rounded-xl border border-stone-200" />
+        </div>
+      </div>
+
+      <!-- STRIP IDENTITAS -->
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 bg-white border border-stone-200 rounded-xl divide-y sm:divide-y-0 sm:divide-x divide-stone-200">
+        <div class="p-5">
+          <p class="text-xs font-mono uppercase text-stone-500">Ketua Yayasan</p>
+          <p class="mt-1 font-serif font-semibold text-stone-900">Hadi Latif, S.Pd.</p>
+        </div>
+        <div class="p-5">
+          <p class="text-xs font-mono uppercase text-stone-500">Kepala Sekolah</p>
+          <p class="mt-1 font-serif font-semibold text-stone-900">Niamelina, A.Ma.</p>
+        </div>
+        <div class="p-5">
+          <p class="text-xs font-mono uppercase text-stone-500">Unit Pendidikan</p>
+          <p class="mt-1 font-serif font-semibold text-stone-900">PAUD/TK · Kesetaraan</p>
+        </div>
+        <div class="p-5">
+          <p class="text-xs font-mono uppercase text-stone-500">WhatsApp Resmi</p>
+          <a href="https://wa.me/62816268477" target="_blank" class="mt-1 inline-block font-mono font-medium text-[#0B5D46]">0816268477</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFIL PIMPINAN -->
+  <section id="profil" class="py-16 bg-white border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div class="bg-[#FAF9F6] border border-stone-200 rounded-xl p-6">
+        <div class="flex items-center gap-4 pb-4 border-b border-stone-200">
+          <img src="/assets/aistudio/PSX_20230719_183849_b2324499.jpg" alt="Hadi Latif, S.Pd." class="w-20 h-20 rounded-lg object-cover object-top border border-stone-200" />
+          <div>
+            <p class="text-xs font-mono text-[#0B5D46]">Ketua Yayasan</p>
+            <h2 class="text-xl font-serif font-semibold">Hadi Latif, S.Pd.</h2>
+          </div>
+        </div>
+        <p class="mt-4 text-sm text-stone-600 leading-relaxed">
+          Memimpin pengelolaan Yayasan Alhadi Karanggan dengan komitmen memperluas akses pendidikan yang bermutu, berkarakter islami, dan mandiri bagi masyarakat Karanggan.
+        </p>
+      </div>
+
+      <div class="bg-[#FAF9F6] border border-stone-200 rounded-xl p-6">
+        <div class="flex items-center gap-4 pb-4 border-b border-stone-200">
+          <div class="w-20 h-20 rounded-lg bg-[#0B5D46] text-white flex items-center justify-center font-serif text-2xl font-semibold">NA</div>
+          <div>
+            <p class="text-xs font-mono text-[#0B5D46]">Kepala Sekolah</p>
+            <h2 class="text-xl font-serif font-semibold">Niamelina, A.Ma.</h2>
+          </div>
+        </div>
+        <p class="mt-4 text-sm text-stone-600 leading-relaxed">
+          Mengawal mutu pembelajaran harian, pembiasaan karakter peserta didik, serta sinergi aktif antara guru dan orang tua/wali murid.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BERITA & DOKUMEN -->
+  <section id="berita" class="py-16 border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-serif font-semibold mb-8">Berita &amp; Pengumuman Terbaru</h2>
+      <div id="news-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <section id="dokumen" class="py-16 bg-white border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-serif font-semibold mb-8">Pusat Dokumen Resmi</h2>
+      <div id="doc-list" class="bg-[#FAF9F6] border border-stone-200 rounded-xl divide-y divide-stone-200"></div>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section id="galeri" class="py-16 border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-serif font-semibold mb-8">Galeri Kegiatan</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <img src="/assets/aistudio/photo_2024-05-19_20-35-16_073e7cc4.jpg" alt="Ujian Komputer" class="aspect-[4/3] w-full object-cover rounded-xl border border-stone-200" />
+        <img src="/assets/aistudio/photo_2024-05-21_09-29-25_403eec8c.jpg" alt="Dewan Pendidik" class="aspect-[4/3] w-full object-cover rounded-xl border border-stone-200" />
+        <img src="/assets/aistudio/WhatsApp_Image_2023-11-01_at_08.19.46_2e629a61_8491d24c.jpg" alt="Pembinaan Siswa" class="aspect-[4/3] w-full object-cover rounded-xl border border-stone-200" />
+        <img src="/assets/aistudio/IMG_20210408_141134_fbab969c.jpg" alt="Senam Pagi TK Al-Hadi" class="aspect-[4/3] w-full object-cover rounded-xl border border-stone-200" />
+      </div>
+    </div>
+  </section>
+
+  <!-- MAPS & WHATSAPP -->
+  <section id="lokasi" class="py-16 bg-white border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-7 border border-stone-200 rounded-xl overflow-hidden bg-[#FAF9F6] p-4">
+        <iframe
+          title="Peta Yayasan Alhadi Karanggan"
+          src="https://maps.google.com/maps?q=YAYASAN+ALHADI+KARANGGAN&output=embed"
+          class="w-full h-[380px] rounded-lg border border-stone-200"
+          loading="lazy"
+        ></iframe>
+      </div>
+      <div class="lg:col-span-5 bg-[#FAF9F6] border border-stone-200 rounded-xl p-6 flex flex-col justify-between">
+        <div>
+          <p class="text-xs font-mono uppercase text-[#0B5D46]">Kontak Resmi</p>
+          <h3 class="mt-2 text-2xl font-serif font-semibold">YAYASAN ALHADI KARANGGAN</h3>
+          <p class="mt-2 text-sm text-stone-600">Karanggan, Gunung Putri, Kabupaten Bogor, Jawa Barat</p>
+          <p class="mt-4 text-sm text-stone-700">WhatsApp Resmi: <strong class="font-mono">0816268477</strong></p>
+        </div>
+        <a href="https://wa.me/62816268477?text=Halo%20Admin%20Yayasan%20Alhadi%20Karanggan" target="_blank" rel="noopener noreferrer" class="mt-6 w-full text-center px-5 py-3 text-sm font-medium bg-[#0B5D46] text-white rounded-lg hover:bg-[#094A38]">
+          Chat WhatsApp Sekarang
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL ADMIN -->
+  <div id="admin-modal" class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white border border-stone-200 rounded-xl max-w-2xl w-full p-6 space-y-6">
+      <div class="flex items-center justify-between border-b border-stone-200 pb-4">
+        <h3 class="text-xl font-serif font-semibold">Panel Admin — Kirim Berita &amp; Dokumen</h3>
+        <button onclick="toggleAdminModal(false)" class="text-sm text-stone-600 hover:text-stone-900">Tutup</button>
+      </div>
+
+      <form onsubmit="submitNews(event)" class="space-y-3 border-b border-stone-200 pb-5">
+        <h4 class="font-semibold text-sm text-[#0B5D46]">1. Kirim Berita Baru</h4>
+        <input id="in-news-title" type="text" required placeholder="Judul Berita" class="w-full px-3 py-2 text-sm border border-stone-200 rounded-lg" />
+        <textarea id="in-news-body" required rows="2" placeholder="Ringkasan Berita" class="w-full px-3 py-2 text-sm border border-stone-200 rounded-lg"></textarea>
+        <button type="submit" class="px-4 py-2 text-xs font-medium bg-[#0B5D46] text-white rounded-lg">Terbitkan Berita</button>
+      </form>
+
+      <form onsubmit="submitDoc(event)" class="space-y-3">
+        <h4 class="font-semibold text-sm text-[#0B5D46]">2. Kirim Dokumen Resmi</h4>
+        <input id="in-doc-title" type="text" required placeholder="Judul Dokumen (Contoh: Surat Edaran PPDB)" class="w-full px-3 py-2 text-sm border border-stone-200 rounded-lg" />
+        <input id="in-doc-url" type="url" required placeholder="Tautan Dokumen (https://drive.google.com/...)" class="w-full px-3 py-2 text-sm border border-stone-200 rounded-lg" />
+        <button type="submit" class="px-4 py-2 text-xs font-medium bg-stone-900 text-white rounded-lg">Kirim Dokumen</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const newsData = JSON.parse(localStorage.getItem('alhadi_news') || '[{"title":"Pembukaan PPDB Yayasan Alhadi Karanggan","body":"Pendaftaran peserta didik baru PAUD/TK dan Kesetaraan telah dibuka."}]');
+    const docData = JSON.parse(localStorage.getItem('alhadi_docs') || '[{"title":"Surat Edaran PPDB 2026","url":"https://wa.me/62816268477"}]');
+
+    function render() {
+      document.getElementById('news-grid').innerHTML = newsData.map(n => `
+        <article class="bg-white border border-stone-200 rounded-xl p-5">
+          <h3 class="font-serif text-lg font-semibold text-stone-900">${n.title}</h3>
+          <p class="mt-2 text-sm text-stone-600">${n.body}</p>
+        </article>
+      `).join('');
+
+      document.getElementById('doc-list').innerHTML = docData.map(d => `
+        <div class="p-5 flex items-center justify-between gap-4">
+          <p class="font-serif font-semibold text-stone-900">${d.title}</p>
+          <a href="${d.url}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 text-xs font-medium bg-[#0B5D46] text-white rounded-lg">Buka Dokumen</a>
+        </div>
+      `).join('');
+    }
+
+    function toggleAdminModal(open) {
+      document.getElementById('admin-modal').classList.toggle('hidden', !open);
+    }
+
+    function submitNews(e) {
+      e.preventDefault();
+      newsData.unshift({ title: document.getElementById('in-news-title').value, body: document.getElementById('in-news-body').value });
+      localStorage.setItem('alhadi_news', JSON.stringify(newsData));
+      e.target.reset();
+      render();
+      toggleAdminModal(false);
+    }
+
+    function submitDoc(e) {
+      e.preventDefault();
+      docData.unshift({ title: document.getElementById('in-doc-title').value, url: document.getElementById('in-doc-url').value });
+      localStorage.setItem('alhadi_docs', JSON.stringify(docData));
+      e.target.reset();
+      render();
+      toggleAdminModal(false);
+    }
+
+    render();
+  </script>
+</body>
+</html>
